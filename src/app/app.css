@@ -1,0 +1,26 @@
+/* Header section */
+.header {
+  text-align: center;
+  background: red;
+  color: white;
+  padding: 15px;
+}
+
+/* Horizontal layout container */
+.container {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+  text-align: center;
+}
+
+/* Sections */
+.story, .photo, .info {
+  width: 30%;
+}
+
+/* Profile image */
+.photo img {
+  width: 120px;
+  border-radius: 50%;
+}
